@@ -1,0 +1,15 @@
+*{
+    color: bisque;
+}
+#headingTwo {
+    color: burlywood;
+}
+body{
+    background-color: black;
+}
+.myclass{
+    color: brown;
+}
+#myid{
+    color: lawngreen;
+}
